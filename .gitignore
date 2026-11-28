@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+*_venv/
+*_venv*/
+venv/
+env/
+ENV/
+
+# Models and large files
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.model
+*.cache/
+*.tar.bz2
+*.tar.gz
+test_wavs/
+
+# Output files
+*.json
+temp_*.wav
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hugging Face cache
+.huggingface/
